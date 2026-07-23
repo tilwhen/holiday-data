@@ -1,0 +1,6621 @@
+{
+  "name": "tilwhen public holiday dataset",
+  "description": "Observed public holidays for the national and subdivision calendars tilwhen sources from official primary references, with correct weekend-substitution (observed vs legal date) logic. Not a worldwide dataset; coverage is only what we can verify against an official source.",
+  "homepage": "https://tilwhen.com",
+  "version": "2026.07.1",
+  "generated": "2026-07-23",
+  "yearRange": [
+    2024,
+    2035
+  ],
+  "license": "CC-BY-4.0",
+  "conventions": {
+    "date": "ISO 8601 (YYYY-MM-DD).",
+    "observed_vs_nominal": "`date` is the observed day off after any substitution; `nominal` is the legal date before substitution; `moved` is true when they differ.",
+    "status": "`rule` = derived from a statutory recurring rule; `declared` = an official per-year date (e.g. moon-sighting Eid). Years without an official declared date are OMITTED, never approximated, and listed in `coverageGaps`."
+  },
+  "sources": {
+    "opm": {
+      "title": "Federal Holidays",
+      "url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+      "publisher": "U.S. Office of Personnel Management",
+      "retrievedAt": "2026-07-12"
+    },
+    "govukBankHolidays": {
+      "title": "UK bank holidays (England & Wales, Scotland, Northern Ireland)",
+      "url": "https://www.gov.uk/bank-holidays",
+      "publisher": "GOV.UK",
+      "retrievedAt": "2026-07-12"
+    },
+    "canadaHolidays": {
+      "title": "Public holidays",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/public-holidays.html",
+      "publisher": "Government of Canada"
+    },
+    "fairworkAu": {
+      "title": "Public holidays",
+      "url": "https://www.fairwork.gov.au/employment-conditions/public-holidays",
+      "publisher": "Fair Work Ombudsman (Australia)"
+    },
+    "ugPublicHolidaysAct": {
+      "title": "Public Holidays Act, Cap 174 (Laws of Uganda, Rev. Ed. 2023)",
+      "url": "https://ulii.org/akn/ug/act/1965/23",
+      "publisher": "ULII / Laws.Africa",
+      "retrievedAt": "2026-07-12"
+    },
+    "ugGovHolidayLists": {
+      "title": "Uganda government annual public holiday lists",
+      "url": "https://publicservice.go.ug/",
+      "publisher": "Government of Uganda",
+      "retrievedAt": "2026-07-12"
+    },
+    "ugEidDeclarations": {
+      "title": "Uganda Eid holiday declarations (UMSC moon sighting + Ministry of Public Service)",
+      "url": "https://publicservice.go.ug/",
+      "publisher": "Uganda Muslim Supreme Council / Ministry of Public Service (Uganda)",
+      "retrievedAt": "2026-07-12"
+    }
+  },
+  "jurisdictions": [
+    {
+      "code": "US",
+      "country": "US",
+      "name": "United States",
+      "label": "United States",
+      "sourceIds": [
+        "opm"
+      ],
+      "observanceRule": "US federal rule: a holiday on Saturday is observed the preceding Friday; on Sunday, the following Monday.",
+      "coverageGaps": [],
+      "holidayCount": 132,
+      "holidays": [
+        {
+          "year": 2024,
+          "name": "New Year's Day",
+          "date": "2024-01-01",
+          "nominal": "2024-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "Martin Luther King Jr. Day",
+          "date": "2024-01-15",
+          "nominal": "2024-01-15",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "Washington's Birthday",
+          "date": "2024-02-19",
+          "nominal": "2024-02-19",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "Memorial Day",
+          "date": "2024-05-27",
+          "nominal": "2024-05-27",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "Juneteenth",
+          "date": "2024-06-19",
+          "nominal": "2024-06-19",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "Independence Day",
+          "date": "2024-07-04",
+          "nominal": "2024-07-04",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "Labor Day",
+          "date": "2024-09-02",
+          "nominal": "2024-09-02",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "Columbus Day",
+          "date": "2024-10-14",
+          "nominal": "2024-10-14",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "Veterans Day",
+          "date": "2024-11-11",
+          "nominal": "2024-11-11",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "Thanksgiving Day",
+          "date": "2024-11-28",
+          "nominal": "2024-11-28",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "Christmas Day",
+          "date": "2024-12-25",
+          "nominal": "2024-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "New Year's Day",
+          "date": "2025-01-01",
+          "nominal": "2025-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "Martin Luther King Jr. Day",
+          "date": "2025-01-20",
+          "nominal": "2025-01-20",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "Washington's Birthday",
+          "date": "2025-02-17",
+          "nominal": "2025-02-17",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "Memorial Day",
+          "date": "2025-05-26",
+          "nominal": "2025-05-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "Juneteenth",
+          "date": "2025-06-19",
+          "nominal": "2025-06-19",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "Independence Day",
+          "date": "2025-07-04",
+          "nominal": "2025-07-04",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "Labor Day",
+          "date": "2025-09-01",
+          "nominal": "2025-09-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "Columbus Day",
+          "date": "2025-10-13",
+          "nominal": "2025-10-13",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "Veterans Day",
+          "date": "2025-11-11",
+          "nominal": "2025-11-11",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "Thanksgiving Day",
+          "date": "2025-11-27",
+          "nominal": "2025-11-27",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "Christmas Day",
+          "date": "2025-12-25",
+          "nominal": "2025-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "New Year's Day",
+          "date": "2026-01-01",
+          "nominal": "2026-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "Martin Luther King Jr. Day",
+          "date": "2026-01-19",
+          "nominal": "2026-01-19",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "Washington's Birthday",
+          "date": "2026-02-16",
+          "nominal": "2026-02-16",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "Memorial Day",
+          "date": "2026-05-25",
+          "nominal": "2026-05-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "Juneteenth",
+          "date": "2026-06-19",
+          "nominal": "2026-06-19",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "Independence Day",
+          "date": "2026-07-03",
+          "nominal": "2026-07-04",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "Labor Day",
+          "date": "2026-09-07",
+          "nominal": "2026-09-07",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "Columbus Day",
+          "date": "2026-10-12",
+          "nominal": "2026-10-12",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "Veterans Day",
+          "date": "2026-11-11",
+          "nominal": "2026-11-11",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26",
+          "nominal": "2026-11-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "Christmas Day",
+          "date": "2026-12-25",
+          "nominal": "2026-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "New Year's Day",
+          "date": "2027-01-01",
+          "nominal": "2027-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18",
+          "nominal": "2027-01-18",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "Washington's Birthday",
+          "date": "2027-02-15",
+          "nominal": "2027-02-15",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "Memorial Day",
+          "date": "2027-05-31",
+          "nominal": "2027-05-31",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "Juneteenth",
+          "date": "2027-06-18",
+          "nominal": "2027-06-19",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "Independence Day",
+          "date": "2027-07-05",
+          "nominal": "2027-07-04",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "Labor Day",
+          "date": "2027-09-06",
+          "nominal": "2027-09-06",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "Columbus Day",
+          "date": "2027-10-11",
+          "nominal": "2027-10-11",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "Veterans Day",
+          "date": "2027-11-11",
+          "nominal": "2027-11-11",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "Thanksgiving Day",
+          "date": "2027-11-25",
+          "nominal": "2027-11-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "Christmas Day",
+          "date": "2027-12-24",
+          "nominal": "2027-12-25",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "New Year's Day",
+          "date": "2027-12-31",
+          "nominal": "2028-01-01",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "Martin Luther King Jr. Day",
+          "date": "2028-01-17",
+          "nominal": "2028-01-17",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "Washington's Birthday",
+          "date": "2028-02-21",
+          "nominal": "2028-02-21",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "Memorial Day",
+          "date": "2028-05-29",
+          "nominal": "2028-05-29",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "Juneteenth",
+          "date": "2028-06-19",
+          "nominal": "2028-06-19",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "Independence Day",
+          "date": "2028-07-04",
+          "nominal": "2028-07-04",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "Labor Day",
+          "date": "2028-09-04",
+          "nominal": "2028-09-04",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "Columbus Day",
+          "date": "2028-10-09",
+          "nominal": "2028-10-09",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "Veterans Day",
+          "date": "2028-11-10",
+          "nominal": "2028-11-11",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "Thanksgiving Day",
+          "date": "2028-11-23",
+          "nominal": "2028-11-23",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "Christmas Day",
+          "date": "2028-12-25",
+          "nominal": "2028-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "New Year's Day",
+          "date": "2029-01-01",
+          "nominal": "2029-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "Martin Luther King Jr. Day",
+          "date": "2029-01-15",
+          "nominal": "2029-01-15",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "Washington's Birthday",
+          "date": "2029-02-19",
+          "nominal": "2029-02-19",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "Memorial Day",
+          "date": "2029-05-28",
+          "nominal": "2029-05-28",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "Juneteenth",
+          "date": "2029-06-19",
+          "nominal": "2029-06-19",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "Independence Day",
+          "date": "2029-07-04",
+          "nominal": "2029-07-04",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "Labor Day",
+          "date": "2029-09-03",
+          "nominal": "2029-09-03",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "Columbus Day",
+          "date": "2029-10-08",
+          "nominal": "2029-10-08",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "Veterans Day",
+          "date": "2029-11-12",
+          "nominal": "2029-11-11",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "Thanksgiving Day",
+          "date": "2029-11-22",
+          "nominal": "2029-11-22",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "Christmas Day",
+          "date": "2029-12-25",
+          "nominal": "2029-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "New Year's Day",
+          "date": "2030-01-01",
+          "nominal": "2030-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "Martin Luther King Jr. Day",
+          "date": "2030-01-21",
+          "nominal": "2030-01-21",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "Washington's Birthday",
+          "date": "2030-02-18",
+          "nominal": "2030-02-18",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "Memorial Day",
+          "date": "2030-05-27",
+          "nominal": "2030-05-27",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "Juneteenth",
+          "date": "2030-06-19",
+          "nominal": "2030-06-19",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "Independence Day",
+          "date": "2030-07-04",
+          "nominal": "2030-07-04",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "Labor Day",
+          "date": "2030-09-02",
+          "nominal": "2030-09-02",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "Columbus Day",
+          "date": "2030-10-14",
+          "nominal": "2030-10-14",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "Veterans Day",
+          "date": "2030-11-11",
+          "nominal": "2030-11-11",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "Thanksgiving Day",
+          "date": "2030-11-28",
+          "nominal": "2030-11-28",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "Christmas Day",
+          "date": "2030-12-25",
+          "nominal": "2030-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "New Year's Day",
+          "date": "2031-01-01",
+          "nominal": "2031-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "Martin Luther King Jr. Day",
+          "date": "2031-01-20",
+          "nominal": "2031-01-20",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "Washington's Birthday",
+          "date": "2031-02-17",
+          "nominal": "2031-02-17",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "Memorial Day",
+          "date": "2031-05-26",
+          "nominal": "2031-05-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "Juneteenth",
+          "date": "2031-06-19",
+          "nominal": "2031-06-19",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "Independence Day",
+          "date": "2031-07-04",
+          "nominal": "2031-07-04",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "Labor Day",
+          "date": "2031-09-01",
+          "nominal": "2031-09-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "Columbus Day",
+          "date": "2031-10-13",
+          "nominal": "2031-10-13",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "Veterans Day",
+          "date": "2031-11-11",
+          "nominal": "2031-11-11",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "Thanksgiving Day",
+          "date": "2031-11-27",
+          "nominal": "2031-11-27",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "Christmas Day",
+          "date": "2031-12-25",
+          "nominal": "2031-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "New Year's Day",
+          "date": "2032-01-01",
+          "nominal": "2032-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "Martin Luther King Jr. Day",
+          "date": "2032-01-19",
+          "nominal": "2032-01-19",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "Washington's Birthday",
+          "date": "2032-02-16",
+          "nominal": "2032-02-16",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "Memorial Day",
+          "date": "2032-05-31",
+          "nominal": "2032-05-31",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "Juneteenth",
+          "date": "2032-06-18",
+          "nominal": "2032-06-19",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "Independence Day",
+          "date": "2032-07-05",
+          "nominal": "2032-07-04",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "Labor Day",
+          "date": "2032-09-06",
+          "nominal": "2032-09-06",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "Columbus Day",
+          "date": "2032-10-11",
+          "nominal": "2032-10-11",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "Veterans Day",
+          "date": "2032-11-11",
+          "nominal": "2032-11-11",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "Thanksgiving Day",
+          "date": "2032-11-25",
+          "nominal": "2032-11-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "Christmas Day",
+          "date": "2032-12-24",
+          "nominal": "2032-12-25",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "New Year's Day",
+          "date": "2032-12-31",
+          "nominal": "2033-01-01",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "Martin Luther King Jr. Day",
+          "date": "2033-01-17",
+          "nominal": "2033-01-17",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "Washington's Birthday",
+          "date": "2033-02-21",
+          "nominal": "2033-02-21",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "Memorial Day",
+          "date": "2033-05-30",
+          "nominal": "2033-05-30",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "Juneteenth",
+          "date": "2033-06-20",
+          "nominal": "2033-06-19",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "Independence Day",
+          "date": "2033-07-04",
+          "nominal": "2033-07-04",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "Labor Day",
+          "date": "2033-09-05",
+          "nominal": "2033-09-05",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "Columbus Day",
+          "date": "2033-10-10",
+          "nominal": "2033-10-10",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "Veterans Day",
+          "date": "2033-11-11",
+          "nominal": "2033-11-11",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "Thanksgiving Day",
+          "date": "2033-11-24",
+          "nominal": "2033-11-24",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "Christmas Day",
+          "date": "2033-12-26",
+          "nominal": "2033-12-25",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "New Year's Day",
+          "date": "2034-01-02",
+          "nominal": "2034-01-01",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "Martin Luther King Jr. Day",
+          "date": "2034-01-16",
+          "nominal": "2034-01-16",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "Washington's Birthday",
+          "date": "2034-02-20",
+          "nominal": "2034-02-20",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "Memorial Day",
+          "date": "2034-05-29",
+          "nominal": "2034-05-29",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "Juneteenth",
+          "date": "2034-06-19",
+          "nominal": "2034-06-19",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "Independence Day",
+          "date": "2034-07-04",
+          "nominal": "2034-07-04",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "Labor Day",
+          "date": "2034-09-04",
+          "nominal": "2034-09-04",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "Columbus Day",
+          "date": "2034-10-09",
+          "nominal": "2034-10-09",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "Veterans Day",
+          "date": "2034-11-10",
+          "nominal": "2034-11-11",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "Thanksgiving Day",
+          "date": "2034-11-23",
+          "nominal": "2034-11-23",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "Christmas Day",
+          "date": "2034-12-25",
+          "nominal": "2034-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "New Year's Day",
+          "date": "2035-01-01",
+          "nominal": "2035-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "Martin Luther King Jr. Day",
+          "date": "2035-01-15",
+          "nominal": "2035-01-15",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "Washington's Birthday",
+          "date": "2035-02-19",
+          "nominal": "2035-02-19",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "Memorial Day",
+          "date": "2035-05-28",
+          "nominal": "2035-05-28",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "Juneteenth",
+          "date": "2035-06-19",
+          "nominal": "2035-06-19",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "Independence Day",
+          "date": "2035-07-04",
+          "nominal": "2035-07-04",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "Labor Day",
+          "date": "2035-09-03",
+          "nominal": "2035-09-03",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "Columbus Day",
+          "date": "2035-10-08",
+          "nominal": "2035-10-08",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "Veterans Day",
+          "date": "2035-11-12",
+          "nominal": "2035-11-11",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "Thanksgiving Day",
+          "date": "2035-11-22",
+          "nominal": "2035-11-22",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "Christmas Day",
+          "date": "2035-12-25",
+          "nominal": "2035-12-25",
+          "moved": false,
+          "status": "rule"
+        }
+      ]
+    },
+    {
+      "code": "GB",
+      "country": "GB",
+      "name": "United Kingdom",
+      "label": "United Kingdom (England & Wales)",
+      "sourceIds": [
+        "govukBankHolidays"
+      ],
+      "observanceRule": "UK substitute day: a holiday on a weekend rolls forward to the next free weekday.",
+      "coverageGaps": [],
+      "holidayCount": 96,
+      "holidays": [
+        {
+          "year": 2024,
+          "name": "New Year's Day",
+          "date": "2024-01-01",
+          "nominal": "2024-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "Good Friday",
+          "date": "2024-03-29",
+          "nominal": "2024-03-29",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "Easter Monday",
+          "date": "2024-04-01",
+          "nominal": "2024-04-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "Early May bank holiday",
+          "date": "2024-05-06",
+          "nominal": "2024-05-06",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "Spring bank holiday",
+          "date": "2024-05-27",
+          "nominal": "2024-05-27",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "Summer bank holiday",
+          "date": "2024-08-26",
+          "nominal": "2024-08-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "Christmas Day",
+          "date": "2024-12-25",
+          "nominal": "2024-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "Boxing Day",
+          "date": "2024-12-26",
+          "nominal": "2024-12-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "New Year's Day",
+          "date": "2025-01-01",
+          "nominal": "2025-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "Good Friday",
+          "date": "2025-04-18",
+          "nominal": "2025-04-18",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "Easter Monday",
+          "date": "2025-04-21",
+          "nominal": "2025-04-21",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "Early May bank holiday",
+          "date": "2025-05-05",
+          "nominal": "2025-05-05",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "Spring bank holiday",
+          "date": "2025-05-26",
+          "nominal": "2025-05-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "Summer bank holiday",
+          "date": "2025-08-25",
+          "nominal": "2025-08-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "Christmas Day",
+          "date": "2025-12-25",
+          "nominal": "2025-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "Boxing Day",
+          "date": "2025-12-26",
+          "nominal": "2025-12-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "New Year's Day",
+          "date": "2026-01-01",
+          "nominal": "2026-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "Good Friday",
+          "date": "2026-04-03",
+          "nominal": "2026-04-03",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "Easter Monday",
+          "date": "2026-04-06",
+          "nominal": "2026-04-06",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "Early May bank holiday",
+          "date": "2026-05-04",
+          "nominal": "2026-05-04",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "Spring bank holiday",
+          "date": "2026-05-25",
+          "nominal": "2026-05-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "Summer bank holiday",
+          "date": "2026-08-31",
+          "nominal": "2026-08-31",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "Christmas Day",
+          "date": "2026-12-25",
+          "nominal": "2026-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "Boxing Day",
+          "date": "2026-12-28",
+          "nominal": "2026-12-26",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "New Year's Day",
+          "date": "2027-01-01",
+          "nominal": "2027-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "Good Friday",
+          "date": "2027-03-26",
+          "nominal": "2027-03-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "Easter Monday",
+          "date": "2027-03-29",
+          "nominal": "2027-03-29",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "Early May bank holiday",
+          "date": "2027-05-03",
+          "nominal": "2027-05-03",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "Spring bank holiday",
+          "date": "2027-05-31",
+          "nominal": "2027-05-31",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "Summer bank holiday",
+          "date": "2027-08-30",
+          "nominal": "2027-08-30",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "Christmas Day",
+          "date": "2027-12-27",
+          "nominal": "2027-12-25",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "Boxing Day",
+          "date": "2027-12-28",
+          "nominal": "2027-12-26",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "New Year's Day",
+          "date": "2028-01-03",
+          "nominal": "2028-01-01",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "Good Friday",
+          "date": "2028-04-14",
+          "nominal": "2028-04-14",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "Easter Monday",
+          "date": "2028-04-17",
+          "nominal": "2028-04-17",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "Early May bank holiday",
+          "date": "2028-05-01",
+          "nominal": "2028-05-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "Spring bank holiday",
+          "date": "2028-05-29",
+          "nominal": "2028-05-29",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "Summer bank holiday",
+          "date": "2028-08-28",
+          "nominal": "2028-08-28",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "Christmas Day",
+          "date": "2028-12-25",
+          "nominal": "2028-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "Boxing Day",
+          "date": "2028-12-26",
+          "nominal": "2028-12-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "New Year's Day",
+          "date": "2029-01-01",
+          "nominal": "2029-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "Good Friday",
+          "date": "2029-03-30",
+          "nominal": "2029-03-30",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "Easter Monday",
+          "date": "2029-04-02",
+          "nominal": "2029-04-02",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "Early May bank holiday",
+          "date": "2029-05-07",
+          "nominal": "2029-05-07",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "Spring bank holiday",
+          "date": "2029-05-28",
+          "nominal": "2029-05-28",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "Summer bank holiday",
+          "date": "2029-08-27",
+          "nominal": "2029-08-27",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "Christmas Day",
+          "date": "2029-12-25",
+          "nominal": "2029-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "Boxing Day",
+          "date": "2029-12-26",
+          "nominal": "2029-12-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "New Year's Day",
+          "date": "2030-01-01",
+          "nominal": "2030-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "Good Friday",
+          "date": "2030-04-19",
+          "nominal": "2030-04-19",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "Easter Monday",
+          "date": "2030-04-22",
+          "nominal": "2030-04-22",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "Early May bank holiday",
+          "date": "2030-05-06",
+          "nominal": "2030-05-06",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "Spring bank holiday",
+          "date": "2030-05-27",
+          "nominal": "2030-05-27",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "Summer bank holiday",
+          "date": "2030-08-26",
+          "nominal": "2030-08-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "Christmas Day",
+          "date": "2030-12-25",
+          "nominal": "2030-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "Boxing Day",
+          "date": "2030-12-26",
+          "nominal": "2030-12-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "New Year's Day",
+          "date": "2031-01-01",
+          "nominal": "2031-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "Good Friday",
+          "date": "2031-04-11",
+          "nominal": "2031-04-11",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "Easter Monday",
+          "date": "2031-04-14",
+          "nominal": "2031-04-14",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "Early May bank holiday",
+          "date": "2031-05-05",
+          "nominal": "2031-05-05",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "Spring bank holiday",
+          "date": "2031-05-26",
+          "nominal": "2031-05-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "Summer bank holiday",
+          "date": "2031-08-25",
+          "nominal": "2031-08-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "Christmas Day",
+          "date": "2031-12-25",
+          "nominal": "2031-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "Boxing Day",
+          "date": "2031-12-26",
+          "nominal": "2031-12-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "New Year's Day",
+          "date": "2032-01-01",
+          "nominal": "2032-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "Good Friday",
+          "date": "2032-03-26",
+          "nominal": "2032-03-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "Easter Monday",
+          "date": "2032-03-29",
+          "nominal": "2032-03-29",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "Early May bank holiday",
+          "date": "2032-05-03",
+          "nominal": "2032-05-03",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "Spring bank holiday",
+          "date": "2032-05-31",
+          "nominal": "2032-05-31",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "Summer bank holiday",
+          "date": "2032-08-30",
+          "nominal": "2032-08-30",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "Christmas Day",
+          "date": "2032-12-27",
+          "nominal": "2032-12-25",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "Boxing Day",
+          "date": "2032-12-28",
+          "nominal": "2032-12-26",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "New Year's Day",
+          "date": "2033-01-03",
+          "nominal": "2033-01-01",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "Good Friday",
+          "date": "2033-04-15",
+          "nominal": "2033-04-15",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "Easter Monday",
+          "date": "2033-04-18",
+          "nominal": "2033-04-18",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "Early May bank holiday",
+          "date": "2033-05-02",
+          "nominal": "2033-05-02",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "Spring bank holiday",
+          "date": "2033-05-30",
+          "nominal": "2033-05-30",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "Summer bank holiday",
+          "date": "2033-08-29",
+          "nominal": "2033-08-29",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "Christmas Day",
+          "date": "2033-12-26",
+          "nominal": "2033-12-25",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "Boxing Day",
+          "date": "2033-12-27",
+          "nominal": "2033-12-26",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "New Year's Day",
+          "date": "2034-01-02",
+          "nominal": "2034-01-01",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "Good Friday",
+          "date": "2034-04-07",
+          "nominal": "2034-04-07",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "Easter Monday",
+          "date": "2034-04-10",
+          "nominal": "2034-04-10",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "Early May bank holiday",
+          "date": "2034-05-01",
+          "nominal": "2034-05-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "Spring bank holiday",
+          "date": "2034-05-29",
+          "nominal": "2034-05-29",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "Summer bank holiday",
+          "date": "2034-08-28",
+          "nominal": "2034-08-28",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "Christmas Day",
+          "date": "2034-12-25",
+          "nominal": "2034-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "Boxing Day",
+          "date": "2034-12-26",
+          "nominal": "2034-12-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "New Year's Day",
+          "date": "2035-01-01",
+          "nominal": "2035-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "Good Friday",
+          "date": "2035-03-23",
+          "nominal": "2035-03-23",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "Easter Monday",
+          "date": "2035-03-26",
+          "nominal": "2035-03-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "Early May bank holiday",
+          "date": "2035-05-07",
+          "nominal": "2035-05-07",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "Spring bank holiday",
+          "date": "2035-05-28",
+          "nominal": "2035-05-28",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "Summer bank holiday",
+          "date": "2035-08-27",
+          "nominal": "2035-08-27",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "Christmas Day",
+          "date": "2035-12-25",
+          "nominal": "2035-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "Boxing Day",
+          "date": "2035-12-26",
+          "nominal": "2035-12-26",
+          "moved": false,
+          "status": "rule"
+        }
+      ]
+    },
+    {
+      "code": "GB-SCT",
+      "country": "GB",
+      "subdivision": "GB-SCT",
+      "name": "Scotland",
+      "label": "United Kingdom (Scotland)",
+      "sourceIds": [
+        "govukBankHolidays"
+      ],
+      "observanceRule": "UK substitute day: a holiday on a weekend rolls forward to the next free weekday.",
+      "coverageGaps": [],
+      "holidayCount": 109,
+      "holidays": [
+        {
+          "year": 2024,
+          "name": "New Year's Day",
+          "date": "2024-01-01",
+          "nominal": "2024-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "2nd January",
+          "date": "2024-01-02",
+          "nominal": "2024-01-02",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "Good Friday",
+          "date": "2024-03-29",
+          "nominal": "2024-03-29",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "Early May bank holiday",
+          "date": "2024-05-06",
+          "nominal": "2024-05-06",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "Spring bank holiday",
+          "date": "2024-05-27",
+          "nominal": "2024-05-27",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "Summer bank holiday",
+          "date": "2024-08-05",
+          "nominal": "2024-08-05",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "St Andrew's Day",
+          "date": "2024-12-02",
+          "nominal": "2024-11-30",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "Christmas Day",
+          "date": "2024-12-25",
+          "nominal": "2024-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "Boxing Day",
+          "date": "2024-12-26",
+          "nominal": "2024-12-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "New Year's Day",
+          "date": "2025-01-01",
+          "nominal": "2025-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "2nd January",
+          "date": "2025-01-02",
+          "nominal": "2025-01-02",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "Good Friday",
+          "date": "2025-04-18",
+          "nominal": "2025-04-18",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "Early May bank holiday",
+          "date": "2025-05-05",
+          "nominal": "2025-05-05",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "Spring bank holiday",
+          "date": "2025-05-26",
+          "nominal": "2025-05-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "Summer bank holiday",
+          "date": "2025-08-04",
+          "nominal": "2025-08-04",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "St Andrew's Day",
+          "date": "2025-12-01",
+          "nominal": "2025-11-30",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "Christmas Day",
+          "date": "2025-12-25",
+          "nominal": "2025-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "Boxing Day",
+          "date": "2025-12-26",
+          "nominal": "2025-12-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "New Year's Day",
+          "date": "2026-01-01",
+          "nominal": "2026-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "2nd January",
+          "date": "2026-01-02",
+          "nominal": "2026-01-02",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "Good Friday",
+          "date": "2026-04-03",
+          "nominal": "2026-04-03",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "Early May bank holiday",
+          "date": "2026-05-04",
+          "nominal": "2026-05-04",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "Spring bank holiday",
+          "date": "2026-05-25",
+          "nominal": "2026-05-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "World Cup bank holiday",
+          "date": "2026-06-15",
+          "nominal": "2026-06-15",
+          "moved": false,
+          "status": "declared",
+          "oneOff": true
+        },
+        {
+          "year": 2026,
+          "name": "Summer bank holiday",
+          "date": "2026-08-03",
+          "nominal": "2026-08-03",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "St Andrew's Day",
+          "date": "2026-11-30",
+          "nominal": "2026-11-30",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "Christmas Day",
+          "date": "2026-12-25",
+          "nominal": "2026-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "Boxing Day",
+          "date": "2026-12-28",
+          "nominal": "2026-12-26",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "New Year's Day",
+          "date": "2027-01-01",
+          "nominal": "2027-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "2nd January",
+          "date": "2027-01-04",
+          "nominal": "2027-01-02",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "Good Friday",
+          "date": "2027-03-26",
+          "nominal": "2027-03-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "Early May bank holiday",
+          "date": "2027-05-03",
+          "nominal": "2027-05-03",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "Spring bank holiday",
+          "date": "2027-05-31",
+          "nominal": "2027-05-31",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "Summer bank holiday",
+          "date": "2027-08-02",
+          "nominal": "2027-08-02",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "St Andrew's Day",
+          "date": "2027-11-30",
+          "nominal": "2027-11-30",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "Christmas Day",
+          "date": "2027-12-27",
+          "nominal": "2027-12-25",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "Boxing Day",
+          "date": "2027-12-28",
+          "nominal": "2027-12-26",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "New Year's Day",
+          "date": "2028-01-03",
+          "nominal": "2028-01-01",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "2nd January",
+          "date": "2028-01-04",
+          "nominal": "2028-01-02",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "Good Friday",
+          "date": "2028-04-14",
+          "nominal": "2028-04-14",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "Early May bank holiday",
+          "date": "2028-05-01",
+          "nominal": "2028-05-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "Spring bank holiday",
+          "date": "2028-05-29",
+          "nominal": "2028-05-29",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "Summer bank holiday",
+          "date": "2028-08-07",
+          "nominal": "2028-08-07",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "St Andrew's Day",
+          "date": "2028-11-30",
+          "nominal": "2028-11-30",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "Christmas Day",
+          "date": "2028-12-25",
+          "nominal": "2028-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "Boxing Day",
+          "date": "2028-12-26",
+          "nominal": "2028-12-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "New Year's Day",
+          "date": "2029-01-01",
+          "nominal": "2029-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "2nd January",
+          "date": "2029-01-02",
+          "nominal": "2029-01-02",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "Good Friday",
+          "date": "2029-03-30",
+          "nominal": "2029-03-30",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "Early May bank holiday",
+          "date": "2029-05-07",
+          "nominal": "2029-05-07",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "Spring bank holiday",
+          "date": "2029-05-28",
+          "nominal": "2029-05-28",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "Summer bank holiday",
+          "date": "2029-08-06",
+          "nominal": "2029-08-06",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "St Andrew's Day",
+          "date": "2029-11-30",
+          "nominal": "2029-11-30",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "Christmas Day",
+          "date": "2029-12-25",
+          "nominal": "2029-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "Boxing Day",
+          "date": "2029-12-26",
+          "nominal": "2029-12-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "New Year's Day",
+          "date": "2030-01-01",
+          "nominal": "2030-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "2nd January",
+          "date": "2030-01-02",
+          "nominal": "2030-01-02",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "Good Friday",
+          "date": "2030-04-19",
+          "nominal": "2030-04-19",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "Early May bank holiday",
+          "date": "2030-05-06",
+          "nominal": "2030-05-06",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "Spring bank holiday",
+          "date": "2030-05-27",
+          "nominal": "2030-05-27",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "Summer bank holiday",
+          "date": "2030-08-05",
+          "nominal": "2030-08-05",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "St Andrew's Day",
+          "date": "2030-12-02",
+          "nominal": "2030-11-30",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "Christmas Day",
+          "date": "2030-12-25",
+          "nominal": "2030-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "Boxing Day",
+          "date": "2030-12-26",
+          "nominal": "2030-12-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "New Year's Day",
+          "date": "2031-01-01",
+          "nominal": "2031-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "2nd January",
+          "date": "2031-01-02",
+          "nominal": "2031-01-02",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "Good Friday",
+          "date": "2031-04-11",
+          "nominal": "2031-04-11",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "Early May bank holiday",
+          "date": "2031-05-05",
+          "nominal": "2031-05-05",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "Spring bank holiday",
+          "date": "2031-05-26",
+          "nominal": "2031-05-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "Summer bank holiday",
+          "date": "2031-08-04",
+          "nominal": "2031-08-04",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "St Andrew's Day",
+          "date": "2031-12-01",
+          "nominal": "2031-11-30",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "Christmas Day",
+          "date": "2031-12-25",
+          "nominal": "2031-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "Boxing Day",
+          "date": "2031-12-26",
+          "nominal": "2031-12-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "New Year's Day",
+          "date": "2032-01-01",
+          "nominal": "2032-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "2nd January",
+          "date": "2032-01-02",
+          "nominal": "2032-01-02",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "Good Friday",
+          "date": "2032-03-26",
+          "nominal": "2032-03-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "Early May bank holiday",
+          "date": "2032-05-03",
+          "nominal": "2032-05-03",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "Spring bank holiday",
+          "date": "2032-05-31",
+          "nominal": "2032-05-31",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "Summer bank holiday",
+          "date": "2032-08-02",
+          "nominal": "2032-08-02",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "St Andrew's Day",
+          "date": "2032-11-30",
+          "nominal": "2032-11-30",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "Christmas Day",
+          "date": "2032-12-27",
+          "nominal": "2032-12-25",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "Boxing Day",
+          "date": "2032-12-28",
+          "nominal": "2032-12-26",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "New Year's Day",
+          "date": "2033-01-03",
+          "nominal": "2033-01-01",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "2nd January",
+          "date": "2033-01-04",
+          "nominal": "2033-01-02",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "Good Friday",
+          "date": "2033-04-15",
+          "nominal": "2033-04-15",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "Early May bank holiday",
+          "date": "2033-05-02",
+          "nominal": "2033-05-02",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "Spring bank holiday",
+          "date": "2033-05-30",
+          "nominal": "2033-05-30",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "Summer bank holiday",
+          "date": "2033-08-01",
+          "nominal": "2033-08-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "St Andrew's Day",
+          "date": "2033-11-30",
+          "nominal": "2033-11-30",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "Christmas Day",
+          "date": "2033-12-26",
+          "nominal": "2033-12-25",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "Boxing Day",
+          "date": "2033-12-27",
+          "nominal": "2033-12-26",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "New Year's Day",
+          "date": "2034-01-02",
+          "nominal": "2034-01-01",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "2nd January",
+          "date": "2034-01-03",
+          "nominal": "2034-01-02",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "Good Friday",
+          "date": "2034-04-07",
+          "nominal": "2034-04-07",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "Early May bank holiday",
+          "date": "2034-05-01",
+          "nominal": "2034-05-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "Spring bank holiday",
+          "date": "2034-05-29",
+          "nominal": "2034-05-29",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "Summer bank holiday",
+          "date": "2034-08-07",
+          "nominal": "2034-08-07",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "St Andrew's Day",
+          "date": "2034-11-30",
+          "nominal": "2034-11-30",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "Christmas Day",
+          "date": "2034-12-25",
+          "nominal": "2034-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "Boxing Day",
+          "date": "2034-12-26",
+          "nominal": "2034-12-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "New Year's Day",
+          "date": "2035-01-01",
+          "nominal": "2035-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "2nd January",
+          "date": "2035-01-02",
+          "nominal": "2035-01-02",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "Good Friday",
+          "date": "2035-03-23",
+          "nominal": "2035-03-23",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "Early May bank holiday",
+          "date": "2035-05-07",
+          "nominal": "2035-05-07",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "Spring bank holiday",
+          "date": "2035-05-28",
+          "nominal": "2035-05-28",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "Summer bank holiday",
+          "date": "2035-08-06",
+          "nominal": "2035-08-06",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "St Andrew's Day",
+          "date": "2035-11-30",
+          "nominal": "2035-11-30",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "Christmas Day",
+          "date": "2035-12-25",
+          "nominal": "2035-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "Boxing Day",
+          "date": "2035-12-26",
+          "nominal": "2035-12-26",
+          "moved": false,
+          "status": "rule"
+        }
+      ]
+    },
+    {
+      "code": "GB-NIR",
+      "country": "GB",
+      "subdivision": "GB-NIR",
+      "name": "Northern Ireland",
+      "label": "United Kingdom (Northern Ireland)",
+      "sourceIds": [
+        "govukBankHolidays"
+      ],
+      "observanceRule": "UK substitute day: a holiday on a weekend rolls forward to the next free weekday.",
+      "coverageGaps": [],
+      "holidayCount": 120,
+      "holidays": [
+        {
+          "year": 2024,
+          "name": "New Year's Day",
+          "date": "2024-01-01",
+          "nominal": "2024-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "St Patrick's Day",
+          "date": "2024-03-18",
+          "nominal": "2024-03-17",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "Good Friday",
+          "date": "2024-03-29",
+          "nominal": "2024-03-29",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "Easter Monday",
+          "date": "2024-04-01",
+          "nominal": "2024-04-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "Early May bank holiday",
+          "date": "2024-05-06",
+          "nominal": "2024-05-06",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "Spring bank holiday",
+          "date": "2024-05-27",
+          "nominal": "2024-05-27",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "Battle of the Boyne (Orangemen’s Day)",
+          "date": "2024-07-12",
+          "nominal": "2024-07-12",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "Summer bank holiday",
+          "date": "2024-08-26",
+          "nominal": "2024-08-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "Christmas Day",
+          "date": "2024-12-25",
+          "nominal": "2024-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "Boxing Day",
+          "date": "2024-12-26",
+          "nominal": "2024-12-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "New Year's Day",
+          "date": "2025-01-01",
+          "nominal": "2025-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "St Patrick's Day",
+          "date": "2025-03-17",
+          "nominal": "2025-03-17",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "Good Friday",
+          "date": "2025-04-18",
+          "nominal": "2025-04-18",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "Easter Monday",
+          "date": "2025-04-21",
+          "nominal": "2025-04-21",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "Early May bank holiday",
+          "date": "2025-05-05",
+          "nominal": "2025-05-05",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "Spring bank holiday",
+          "date": "2025-05-26",
+          "nominal": "2025-05-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "Battle of the Boyne (Orangemen’s Day)",
+          "date": "2025-07-14",
+          "nominal": "2025-07-12",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "Summer bank holiday",
+          "date": "2025-08-25",
+          "nominal": "2025-08-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "Christmas Day",
+          "date": "2025-12-25",
+          "nominal": "2025-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "Boxing Day",
+          "date": "2025-12-26",
+          "nominal": "2025-12-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "New Year's Day",
+          "date": "2026-01-01",
+          "nominal": "2026-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "St Patrick's Day",
+          "date": "2026-03-17",
+          "nominal": "2026-03-17",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "Good Friday",
+          "date": "2026-04-03",
+          "nominal": "2026-04-03",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "Easter Monday",
+          "date": "2026-04-06",
+          "nominal": "2026-04-06",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "Early May bank holiday",
+          "date": "2026-05-04",
+          "nominal": "2026-05-04",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "Spring bank holiday",
+          "date": "2026-05-25",
+          "nominal": "2026-05-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "Battle of the Boyne (Orangemen’s Day)",
+          "date": "2026-07-13",
+          "nominal": "2026-07-12",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "Summer bank holiday",
+          "date": "2026-08-31",
+          "nominal": "2026-08-31",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "Christmas Day",
+          "date": "2026-12-25",
+          "nominal": "2026-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "Boxing Day",
+          "date": "2026-12-28",
+          "nominal": "2026-12-26",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "New Year's Day",
+          "date": "2027-01-01",
+          "nominal": "2027-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "St Patrick's Day",
+          "date": "2027-03-17",
+          "nominal": "2027-03-17",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "Good Friday",
+          "date": "2027-03-26",
+          "nominal": "2027-03-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "Easter Monday",
+          "date": "2027-03-29",
+          "nominal": "2027-03-29",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "Early May bank holiday",
+          "date": "2027-05-03",
+          "nominal": "2027-05-03",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "Spring bank holiday",
+          "date": "2027-05-31",
+          "nominal": "2027-05-31",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "Battle of the Boyne (Orangemen’s Day)",
+          "date": "2027-07-12",
+          "nominal": "2027-07-12",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "Summer bank holiday",
+          "date": "2027-08-30",
+          "nominal": "2027-08-30",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "Christmas Day",
+          "date": "2027-12-27",
+          "nominal": "2027-12-25",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "Boxing Day",
+          "date": "2027-12-28",
+          "nominal": "2027-12-26",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "New Year's Day",
+          "date": "2028-01-03",
+          "nominal": "2028-01-01",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "St Patrick's Day",
+          "date": "2028-03-17",
+          "nominal": "2028-03-17",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "Good Friday",
+          "date": "2028-04-14",
+          "nominal": "2028-04-14",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "Easter Monday",
+          "date": "2028-04-17",
+          "nominal": "2028-04-17",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "Early May bank holiday",
+          "date": "2028-05-01",
+          "nominal": "2028-05-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "Spring bank holiday",
+          "date": "2028-05-29",
+          "nominal": "2028-05-29",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "Battle of the Boyne (Orangemen’s Day)",
+          "date": "2028-07-12",
+          "nominal": "2028-07-12",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "Summer bank holiday",
+          "date": "2028-08-28",
+          "nominal": "2028-08-28",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "Christmas Day",
+          "date": "2028-12-25",
+          "nominal": "2028-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "Boxing Day",
+          "date": "2028-12-26",
+          "nominal": "2028-12-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "New Year's Day",
+          "date": "2029-01-01",
+          "nominal": "2029-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "St Patrick's Day",
+          "date": "2029-03-19",
+          "nominal": "2029-03-17",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "Good Friday",
+          "date": "2029-03-30",
+          "nominal": "2029-03-30",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "Easter Monday",
+          "date": "2029-04-02",
+          "nominal": "2029-04-02",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "Early May bank holiday",
+          "date": "2029-05-07",
+          "nominal": "2029-05-07",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "Spring bank holiday",
+          "date": "2029-05-28",
+          "nominal": "2029-05-28",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "Battle of the Boyne (Orangemen’s Day)",
+          "date": "2029-07-12",
+          "nominal": "2029-07-12",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "Summer bank holiday",
+          "date": "2029-08-27",
+          "nominal": "2029-08-27",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "Christmas Day",
+          "date": "2029-12-25",
+          "nominal": "2029-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "Boxing Day",
+          "date": "2029-12-26",
+          "nominal": "2029-12-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "New Year's Day",
+          "date": "2030-01-01",
+          "nominal": "2030-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "St Patrick's Day",
+          "date": "2030-03-18",
+          "nominal": "2030-03-17",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "Good Friday",
+          "date": "2030-04-19",
+          "nominal": "2030-04-19",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "Easter Monday",
+          "date": "2030-04-22",
+          "nominal": "2030-04-22",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "Early May bank holiday",
+          "date": "2030-05-06",
+          "nominal": "2030-05-06",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "Spring bank holiday",
+          "date": "2030-05-27",
+          "nominal": "2030-05-27",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "Battle of the Boyne (Orangemen’s Day)",
+          "date": "2030-07-12",
+          "nominal": "2030-07-12",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "Summer bank holiday",
+          "date": "2030-08-26",
+          "nominal": "2030-08-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "Christmas Day",
+          "date": "2030-12-25",
+          "nominal": "2030-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "Boxing Day",
+          "date": "2030-12-26",
+          "nominal": "2030-12-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "New Year's Day",
+          "date": "2031-01-01",
+          "nominal": "2031-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "St Patrick's Day",
+          "date": "2031-03-17",
+          "nominal": "2031-03-17",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "Good Friday",
+          "date": "2031-04-11",
+          "nominal": "2031-04-11",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "Easter Monday",
+          "date": "2031-04-14",
+          "nominal": "2031-04-14",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "Early May bank holiday",
+          "date": "2031-05-05",
+          "nominal": "2031-05-05",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "Spring bank holiday",
+          "date": "2031-05-26",
+          "nominal": "2031-05-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "Battle of the Boyne (Orangemen’s Day)",
+          "date": "2031-07-14",
+          "nominal": "2031-07-12",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "Summer bank holiday",
+          "date": "2031-08-25",
+          "nominal": "2031-08-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "Christmas Day",
+          "date": "2031-12-25",
+          "nominal": "2031-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "Boxing Day",
+          "date": "2031-12-26",
+          "nominal": "2031-12-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "New Year's Day",
+          "date": "2032-01-01",
+          "nominal": "2032-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "St Patrick's Day",
+          "date": "2032-03-17",
+          "nominal": "2032-03-17",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "Good Friday",
+          "date": "2032-03-26",
+          "nominal": "2032-03-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "Easter Monday",
+          "date": "2032-03-29",
+          "nominal": "2032-03-29",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "Early May bank holiday",
+          "date": "2032-05-03",
+          "nominal": "2032-05-03",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "Spring bank holiday",
+          "date": "2032-05-31",
+          "nominal": "2032-05-31",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "Battle of the Boyne (Orangemen’s Day)",
+          "date": "2032-07-12",
+          "nominal": "2032-07-12",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "Summer bank holiday",
+          "date": "2032-08-30",
+          "nominal": "2032-08-30",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "Christmas Day",
+          "date": "2032-12-27",
+          "nominal": "2032-12-25",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "Boxing Day",
+          "date": "2032-12-28",
+          "nominal": "2032-12-26",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "New Year's Day",
+          "date": "2033-01-03",
+          "nominal": "2033-01-01",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "St Patrick's Day",
+          "date": "2033-03-17",
+          "nominal": "2033-03-17",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "Good Friday",
+          "date": "2033-04-15",
+          "nominal": "2033-04-15",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "Easter Monday",
+          "date": "2033-04-18",
+          "nominal": "2033-04-18",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "Early May bank holiday",
+          "date": "2033-05-02",
+          "nominal": "2033-05-02",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "Spring bank holiday",
+          "date": "2033-05-30",
+          "nominal": "2033-05-30",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "Battle of the Boyne (Orangemen’s Day)",
+          "date": "2033-07-12",
+          "nominal": "2033-07-12",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "Summer bank holiday",
+          "date": "2033-08-29",
+          "nominal": "2033-08-29",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "Christmas Day",
+          "date": "2033-12-26",
+          "nominal": "2033-12-25",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "Boxing Day",
+          "date": "2033-12-27",
+          "nominal": "2033-12-26",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "New Year's Day",
+          "date": "2034-01-02",
+          "nominal": "2034-01-01",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "St Patrick's Day",
+          "date": "2034-03-17",
+          "nominal": "2034-03-17",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "Good Friday",
+          "date": "2034-04-07",
+          "nominal": "2034-04-07",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "Easter Monday",
+          "date": "2034-04-10",
+          "nominal": "2034-04-10",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "Early May bank holiday",
+          "date": "2034-05-01",
+          "nominal": "2034-05-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "Spring bank holiday",
+          "date": "2034-05-29",
+          "nominal": "2034-05-29",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "Battle of the Boyne (Orangemen’s Day)",
+          "date": "2034-07-12",
+          "nominal": "2034-07-12",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "Summer bank holiday",
+          "date": "2034-08-28",
+          "nominal": "2034-08-28",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "Christmas Day",
+          "date": "2034-12-25",
+          "nominal": "2034-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "Boxing Day",
+          "date": "2034-12-26",
+          "nominal": "2034-12-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "New Year's Day",
+          "date": "2035-01-01",
+          "nominal": "2035-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "St Patrick's Day",
+          "date": "2035-03-19",
+          "nominal": "2035-03-17",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "Good Friday",
+          "date": "2035-03-23",
+          "nominal": "2035-03-23",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "Easter Monday",
+          "date": "2035-03-26",
+          "nominal": "2035-03-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "Early May bank holiday",
+          "date": "2035-05-07",
+          "nominal": "2035-05-07",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "Spring bank holiday",
+          "date": "2035-05-28",
+          "nominal": "2035-05-28",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "Battle of the Boyne (Orangemen’s Day)",
+          "date": "2035-07-12",
+          "nominal": "2035-07-12",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "Summer bank holiday",
+          "date": "2035-08-27",
+          "nominal": "2035-08-27",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "Christmas Day",
+          "date": "2035-12-25",
+          "nominal": "2035-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "Boxing Day",
+          "date": "2035-12-26",
+          "nominal": "2035-12-26",
+          "moved": false,
+          "status": "rule"
+        }
+      ]
+    },
+    {
+      "code": "CA",
+      "country": "CA",
+      "name": "Canada",
+      "label": "Canada",
+      "sourceIds": [
+        "canadaHolidays"
+      ],
+      "observanceRule": "Substitute day: a holiday on a weekend rolls forward to the next free weekday.",
+      "coverageGaps": [],
+      "holidayCount": 108,
+      "holidays": [
+        {
+          "year": 2024,
+          "name": "New Year's Day",
+          "date": "2024-01-01",
+          "nominal": "2024-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "Good Friday",
+          "date": "2024-03-29",
+          "nominal": "2024-03-29",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "Victoria Day",
+          "date": "2024-05-20",
+          "nominal": "2024-05-20",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "Canada Day",
+          "date": "2024-07-01",
+          "nominal": "2024-07-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "Labour Day",
+          "date": "2024-09-02",
+          "nominal": "2024-09-02",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "Thanksgiving Day",
+          "date": "2024-10-14",
+          "nominal": "2024-10-14",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "Remembrance Day",
+          "date": "2024-11-11",
+          "nominal": "2024-11-11",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "Christmas Day",
+          "date": "2024-12-25",
+          "nominal": "2024-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "Boxing Day",
+          "date": "2024-12-26",
+          "nominal": "2024-12-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "New Year's Day",
+          "date": "2025-01-01",
+          "nominal": "2025-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "Good Friday",
+          "date": "2025-04-18",
+          "nominal": "2025-04-18",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "Victoria Day",
+          "date": "2025-05-19",
+          "nominal": "2025-05-19",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "Canada Day",
+          "date": "2025-07-01",
+          "nominal": "2025-07-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "Labour Day",
+          "date": "2025-09-01",
+          "nominal": "2025-09-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "Thanksgiving Day",
+          "date": "2025-10-13",
+          "nominal": "2025-10-13",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "Remembrance Day",
+          "date": "2025-11-11",
+          "nominal": "2025-11-11",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "Christmas Day",
+          "date": "2025-12-25",
+          "nominal": "2025-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "Boxing Day",
+          "date": "2025-12-26",
+          "nominal": "2025-12-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "New Year's Day",
+          "date": "2026-01-01",
+          "nominal": "2026-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "Good Friday",
+          "date": "2026-04-03",
+          "nominal": "2026-04-03",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "Victoria Day",
+          "date": "2026-05-18",
+          "nominal": "2026-05-18",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "Canada Day",
+          "date": "2026-07-01",
+          "nominal": "2026-07-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "Labour Day",
+          "date": "2026-09-07",
+          "nominal": "2026-09-07",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "Thanksgiving Day",
+          "date": "2026-10-12",
+          "nominal": "2026-10-12",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "Remembrance Day",
+          "date": "2026-11-11",
+          "nominal": "2026-11-11",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "Christmas Day",
+          "date": "2026-12-25",
+          "nominal": "2026-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "Boxing Day",
+          "date": "2026-12-28",
+          "nominal": "2026-12-26",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "New Year's Day",
+          "date": "2027-01-01",
+          "nominal": "2027-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "Good Friday",
+          "date": "2027-03-26",
+          "nominal": "2027-03-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "Victoria Day",
+          "date": "2027-05-24",
+          "nominal": "2027-05-24",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "Canada Day",
+          "date": "2027-07-01",
+          "nominal": "2027-07-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "Labour Day",
+          "date": "2027-09-06",
+          "nominal": "2027-09-06",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "Thanksgiving Day",
+          "date": "2027-10-11",
+          "nominal": "2027-10-11",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "Remembrance Day",
+          "date": "2027-11-11",
+          "nominal": "2027-11-11",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "Christmas Day",
+          "date": "2027-12-27",
+          "nominal": "2027-12-25",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "Boxing Day",
+          "date": "2027-12-28",
+          "nominal": "2027-12-26",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "New Year's Day",
+          "date": "2028-01-03",
+          "nominal": "2028-01-01",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "Good Friday",
+          "date": "2028-04-14",
+          "nominal": "2028-04-14",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "Victoria Day",
+          "date": "2028-05-22",
+          "nominal": "2028-05-22",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "Canada Day",
+          "date": "2028-07-03",
+          "nominal": "2028-07-01",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "Labour Day",
+          "date": "2028-09-04",
+          "nominal": "2028-09-04",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "Thanksgiving Day",
+          "date": "2028-10-09",
+          "nominal": "2028-10-09",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "Remembrance Day",
+          "date": "2028-11-13",
+          "nominal": "2028-11-11",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "Christmas Day",
+          "date": "2028-12-25",
+          "nominal": "2028-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "Boxing Day",
+          "date": "2028-12-26",
+          "nominal": "2028-12-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "New Year's Day",
+          "date": "2029-01-01",
+          "nominal": "2029-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "Good Friday",
+          "date": "2029-03-30",
+          "nominal": "2029-03-30",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "Victoria Day",
+          "date": "2029-05-21",
+          "nominal": "2029-05-21",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "Canada Day",
+          "date": "2029-07-02",
+          "nominal": "2029-07-01",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "Labour Day",
+          "date": "2029-09-03",
+          "nominal": "2029-09-03",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "Thanksgiving Day",
+          "date": "2029-10-08",
+          "nominal": "2029-10-08",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "Remembrance Day",
+          "date": "2029-11-12",
+          "nominal": "2029-11-11",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "Christmas Day",
+          "date": "2029-12-25",
+          "nominal": "2029-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "Boxing Day",
+          "date": "2029-12-26",
+          "nominal": "2029-12-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "New Year's Day",
+          "date": "2030-01-01",
+          "nominal": "2030-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "Good Friday",
+          "date": "2030-04-19",
+          "nominal": "2030-04-19",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "Victoria Day",
+          "date": "2030-05-20",
+          "nominal": "2030-05-20",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "Canada Day",
+          "date": "2030-07-01",
+          "nominal": "2030-07-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "Labour Day",
+          "date": "2030-09-02",
+          "nominal": "2030-09-02",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "Thanksgiving Day",
+          "date": "2030-10-14",
+          "nominal": "2030-10-14",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "Remembrance Day",
+          "date": "2030-11-11",
+          "nominal": "2030-11-11",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "Christmas Day",
+          "date": "2030-12-25",
+          "nominal": "2030-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "Boxing Day",
+          "date": "2030-12-26",
+          "nominal": "2030-12-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "New Year's Day",
+          "date": "2031-01-01",
+          "nominal": "2031-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "Good Friday",
+          "date": "2031-04-11",
+          "nominal": "2031-04-11",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "Victoria Day",
+          "date": "2031-05-19",
+          "nominal": "2031-05-19",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "Canada Day",
+          "date": "2031-07-01",
+          "nominal": "2031-07-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "Labour Day",
+          "date": "2031-09-01",
+          "nominal": "2031-09-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "Thanksgiving Day",
+          "date": "2031-10-13",
+          "nominal": "2031-10-13",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "Remembrance Day",
+          "date": "2031-11-11",
+          "nominal": "2031-11-11",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "Christmas Day",
+          "date": "2031-12-25",
+          "nominal": "2031-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "Boxing Day",
+          "date": "2031-12-26",
+          "nominal": "2031-12-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "New Year's Day",
+          "date": "2032-01-01",
+          "nominal": "2032-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "Good Friday",
+          "date": "2032-03-26",
+          "nominal": "2032-03-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "Victoria Day",
+          "date": "2032-05-24",
+          "nominal": "2032-05-24",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "Canada Day",
+          "date": "2032-07-01",
+          "nominal": "2032-07-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "Labour Day",
+          "date": "2032-09-06",
+          "nominal": "2032-09-06",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "Thanksgiving Day",
+          "date": "2032-10-11",
+          "nominal": "2032-10-11",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "Remembrance Day",
+          "date": "2032-11-11",
+          "nominal": "2032-11-11",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "Christmas Day",
+          "date": "2032-12-27",
+          "nominal": "2032-12-25",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "Boxing Day",
+          "date": "2032-12-28",
+          "nominal": "2032-12-26",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "New Year's Day",
+          "date": "2033-01-03",
+          "nominal": "2033-01-01",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "Good Friday",
+          "date": "2033-04-15",
+          "nominal": "2033-04-15",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "Victoria Day",
+          "date": "2033-05-23",
+          "nominal": "2033-05-23",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "Canada Day",
+          "date": "2033-07-01",
+          "nominal": "2033-07-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "Labour Day",
+          "date": "2033-09-05",
+          "nominal": "2033-09-05",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "Thanksgiving Day",
+          "date": "2033-10-10",
+          "nominal": "2033-10-10",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "Remembrance Day",
+          "date": "2033-11-11",
+          "nominal": "2033-11-11",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "Christmas Day",
+          "date": "2033-12-26",
+          "nominal": "2033-12-25",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "Boxing Day",
+          "date": "2033-12-27",
+          "nominal": "2033-12-26",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "New Year's Day",
+          "date": "2034-01-02",
+          "nominal": "2034-01-01",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "Good Friday",
+          "date": "2034-04-07",
+          "nominal": "2034-04-07",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "Victoria Day",
+          "date": "2034-05-22",
+          "nominal": "2034-05-22",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "Canada Day",
+          "date": "2034-07-03",
+          "nominal": "2034-07-01",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "Labour Day",
+          "date": "2034-09-04",
+          "nominal": "2034-09-04",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "Thanksgiving Day",
+          "date": "2034-10-09",
+          "nominal": "2034-10-09",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "Remembrance Day",
+          "date": "2034-11-13",
+          "nominal": "2034-11-11",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "Christmas Day",
+          "date": "2034-12-25",
+          "nominal": "2034-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "Boxing Day",
+          "date": "2034-12-26",
+          "nominal": "2034-12-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "New Year's Day",
+          "date": "2035-01-01",
+          "nominal": "2035-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "Good Friday",
+          "date": "2035-03-23",
+          "nominal": "2035-03-23",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "Victoria Day",
+          "date": "2035-05-21",
+          "nominal": "2035-05-21",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "Canada Day",
+          "date": "2035-07-02",
+          "nominal": "2035-07-01",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "Labour Day",
+          "date": "2035-09-03",
+          "nominal": "2035-09-03",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "Thanksgiving Day",
+          "date": "2035-10-08",
+          "nominal": "2035-10-08",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "Remembrance Day",
+          "date": "2035-11-12",
+          "nominal": "2035-11-11",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "Christmas Day",
+          "date": "2035-12-25",
+          "nominal": "2035-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "Boxing Day",
+          "date": "2035-12-26",
+          "nominal": "2035-12-26",
+          "moved": false,
+          "status": "rule"
+        }
+      ]
+    },
+    {
+      "code": "AU",
+      "country": "AU",
+      "name": "Australia",
+      "label": "Australia",
+      "sourceIds": [
+        "fairworkAu"
+      ],
+      "observanceRule": "Substitute day: a holiday on a weekend rolls forward to the next free weekday.",
+      "coverageGaps": [],
+      "holidayCount": 84,
+      "holidays": [
+        {
+          "year": 2024,
+          "name": "New Year's Day",
+          "date": "2024-01-01",
+          "nominal": "2024-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "Australia Day",
+          "date": "2024-01-26",
+          "nominal": "2024-01-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "Good Friday",
+          "date": "2024-03-29",
+          "nominal": "2024-03-29",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "Easter Monday",
+          "date": "2024-04-01",
+          "nominal": "2024-04-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "Anzac Day",
+          "date": "2024-04-25",
+          "nominal": "2024-04-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "Christmas Day",
+          "date": "2024-12-25",
+          "nominal": "2024-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "Boxing Day",
+          "date": "2024-12-26",
+          "nominal": "2024-12-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "New Year's Day",
+          "date": "2025-01-01",
+          "nominal": "2025-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "Australia Day",
+          "date": "2025-01-27",
+          "nominal": "2025-01-26",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "Good Friday",
+          "date": "2025-04-18",
+          "nominal": "2025-04-18",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "Easter Monday",
+          "date": "2025-04-21",
+          "nominal": "2025-04-21",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "Anzac Day",
+          "date": "2025-04-25",
+          "nominal": "2025-04-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "Christmas Day",
+          "date": "2025-12-25",
+          "nominal": "2025-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "Boxing Day",
+          "date": "2025-12-26",
+          "nominal": "2025-12-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "New Year's Day",
+          "date": "2026-01-01",
+          "nominal": "2026-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "Australia Day",
+          "date": "2026-01-26",
+          "nominal": "2026-01-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "Good Friday",
+          "date": "2026-04-03",
+          "nominal": "2026-04-03",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "Easter Monday",
+          "date": "2026-04-06",
+          "nominal": "2026-04-06",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "Anzac Day",
+          "date": "2026-04-25",
+          "nominal": "2026-04-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "Christmas Day",
+          "date": "2026-12-25",
+          "nominal": "2026-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "Boxing Day",
+          "date": "2026-12-28",
+          "nominal": "2026-12-26",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "New Year's Day",
+          "date": "2027-01-01",
+          "nominal": "2027-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "Australia Day",
+          "date": "2027-01-26",
+          "nominal": "2027-01-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "Good Friday",
+          "date": "2027-03-26",
+          "nominal": "2027-03-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "Easter Monday",
+          "date": "2027-03-29",
+          "nominal": "2027-03-29",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "Anzac Day",
+          "date": "2027-04-25",
+          "nominal": "2027-04-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "Christmas Day",
+          "date": "2027-12-27",
+          "nominal": "2027-12-25",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "Boxing Day",
+          "date": "2027-12-28",
+          "nominal": "2027-12-26",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "New Year's Day",
+          "date": "2028-01-03",
+          "nominal": "2028-01-01",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "Australia Day",
+          "date": "2028-01-26",
+          "nominal": "2028-01-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "Good Friday",
+          "date": "2028-04-14",
+          "nominal": "2028-04-14",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "Easter Monday",
+          "date": "2028-04-17",
+          "nominal": "2028-04-17",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "Anzac Day",
+          "date": "2028-04-25",
+          "nominal": "2028-04-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "Christmas Day",
+          "date": "2028-12-25",
+          "nominal": "2028-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "Boxing Day",
+          "date": "2028-12-26",
+          "nominal": "2028-12-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "New Year's Day",
+          "date": "2029-01-01",
+          "nominal": "2029-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "Australia Day",
+          "date": "2029-01-26",
+          "nominal": "2029-01-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "Good Friday",
+          "date": "2029-03-30",
+          "nominal": "2029-03-30",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "Easter Monday",
+          "date": "2029-04-02",
+          "nominal": "2029-04-02",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "Anzac Day",
+          "date": "2029-04-25",
+          "nominal": "2029-04-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "Christmas Day",
+          "date": "2029-12-25",
+          "nominal": "2029-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "Boxing Day",
+          "date": "2029-12-26",
+          "nominal": "2029-12-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "New Year's Day",
+          "date": "2030-01-01",
+          "nominal": "2030-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "Australia Day",
+          "date": "2030-01-28",
+          "nominal": "2030-01-26",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "Good Friday",
+          "date": "2030-04-19",
+          "nominal": "2030-04-19",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "Easter Monday",
+          "date": "2030-04-22",
+          "nominal": "2030-04-22",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "Anzac Day",
+          "date": "2030-04-25",
+          "nominal": "2030-04-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "Christmas Day",
+          "date": "2030-12-25",
+          "nominal": "2030-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "Boxing Day",
+          "date": "2030-12-26",
+          "nominal": "2030-12-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "New Year's Day",
+          "date": "2031-01-01",
+          "nominal": "2031-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "Australia Day",
+          "date": "2031-01-27",
+          "nominal": "2031-01-26",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "Good Friday",
+          "date": "2031-04-11",
+          "nominal": "2031-04-11",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "Easter Monday",
+          "date": "2031-04-14",
+          "nominal": "2031-04-14",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "Anzac Day",
+          "date": "2031-04-25",
+          "nominal": "2031-04-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "Christmas Day",
+          "date": "2031-12-25",
+          "nominal": "2031-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "Boxing Day",
+          "date": "2031-12-26",
+          "nominal": "2031-12-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "New Year's Day",
+          "date": "2032-01-01",
+          "nominal": "2032-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "Australia Day",
+          "date": "2032-01-26",
+          "nominal": "2032-01-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "Good Friday",
+          "date": "2032-03-26",
+          "nominal": "2032-03-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "Easter Monday",
+          "date": "2032-03-29",
+          "nominal": "2032-03-29",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "Anzac Day",
+          "date": "2032-04-25",
+          "nominal": "2032-04-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "Christmas Day",
+          "date": "2032-12-27",
+          "nominal": "2032-12-25",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "Boxing Day",
+          "date": "2032-12-28",
+          "nominal": "2032-12-26",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "New Year's Day",
+          "date": "2033-01-03",
+          "nominal": "2033-01-01",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "Australia Day",
+          "date": "2033-01-26",
+          "nominal": "2033-01-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "Good Friday",
+          "date": "2033-04-15",
+          "nominal": "2033-04-15",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "Easter Monday",
+          "date": "2033-04-18",
+          "nominal": "2033-04-18",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "Anzac Day",
+          "date": "2033-04-25",
+          "nominal": "2033-04-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "Christmas Day",
+          "date": "2033-12-26",
+          "nominal": "2033-12-25",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "Boxing Day",
+          "date": "2033-12-27",
+          "nominal": "2033-12-26",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "New Year's Day",
+          "date": "2034-01-02",
+          "nominal": "2034-01-01",
+          "moved": true,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "Australia Day",
+          "date": "2034-01-26",
+          "nominal": "2034-01-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "Good Friday",
+          "date": "2034-04-07",
+          "nominal": "2034-04-07",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "Easter Monday",
+          "date": "2034-04-10",
+          "nominal": "2034-04-10",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "Anzac Day",
+          "date": "2034-04-25",
+          "nominal": "2034-04-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "Christmas Day",
+          "date": "2034-12-25",
+          "nominal": "2034-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "Boxing Day",
+          "date": "2034-12-26",
+          "nominal": "2034-12-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "New Year's Day",
+          "date": "2035-01-01",
+          "nominal": "2035-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "Australia Day",
+          "date": "2035-01-26",
+          "nominal": "2035-01-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "Good Friday",
+          "date": "2035-03-23",
+          "nominal": "2035-03-23",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "Easter Monday",
+          "date": "2035-03-26",
+          "nominal": "2035-03-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "Anzac Day",
+          "date": "2035-04-25",
+          "nominal": "2035-04-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "Christmas Day",
+          "date": "2035-12-25",
+          "nominal": "2035-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "Boxing Day",
+          "date": "2035-12-26",
+          "nominal": "2035-12-26",
+          "moved": false,
+          "status": "rule"
+        }
+      ]
+    },
+    {
+      "code": "UG",
+      "country": "UG",
+      "name": "Uganda",
+      "label": "Uganda",
+      "sourceIds": [
+        "ugPublicHolidaysAct",
+        "ugGovHolidayLists",
+        "ugEidDeclarations"
+      ],
+      "observanceRule": "Ugandan law has no weekend-substitution rule; the observed date always equals the legal date.",
+      "coverageGaps": [
+        {
+          "name": "Eid al-Fitr",
+          "year": 2024
+        },
+        {
+          "name": "Eid al-Fitr",
+          "year": 2027
+        },
+        {
+          "name": "Eid al-Fitr",
+          "year": 2028
+        },
+        {
+          "name": "Eid al-Fitr",
+          "year": 2029
+        },
+        {
+          "name": "Eid al-Fitr",
+          "year": 2030
+        },
+        {
+          "name": "Eid al-Fitr",
+          "year": 2031
+        },
+        {
+          "name": "Eid al-Fitr",
+          "year": 2032
+        },
+        {
+          "name": "Eid al-Fitr",
+          "year": 2033
+        },
+        {
+          "name": "Eid al-Fitr",
+          "year": 2034
+        },
+        {
+          "name": "Eid al-Fitr",
+          "year": 2035
+        },
+        {
+          "name": "Eid al-Adha",
+          "year": 2024
+        },
+        {
+          "name": "Eid al-Adha",
+          "year": 2027
+        },
+        {
+          "name": "Eid al-Adha",
+          "year": 2028
+        },
+        {
+          "name": "Eid al-Adha",
+          "year": 2029
+        },
+        {
+          "name": "Eid al-Adha",
+          "year": 2030
+        },
+        {
+          "name": "Eid al-Adha",
+          "year": 2031
+        },
+        {
+          "name": "Eid al-Adha",
+          "year": 2032
+        },
+        {
+          "name": "Eid al-Adha",
+          "year": 2033
+        },
+        {
+          "name": "Eid al-Adha",
+          "year": 2034
+        },
+        {
+          "name": "Eid al-Adha",
+          "year": 2035
+        }
+      ],
+      "holidayCount": 148,
+      "holidays": [
+        {
+          "year": 2024,
+          "name": "New Year's Day",
+          "date": "2024-01-01",
+          "nominal": "2024-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "NRM Liberation Day",
+          "date": "2024-01-26",
+          "nominal": "2024-01-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "Archbishop Janani Luwum Day",
+          "date": "2024-02-16",
+          "nominal": "2024-02-16",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "International Women's Day",
+          "date": "2024-03-08",
+          "nominal": "2024-03-08",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "Good Friday",
+          "date": "2024-03-29",
+          "nominal": "2024-03-29",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "Easter Monday",
+          "date": "2024-04-01",
+          "nominal": "2024-04-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "Labour Day",
+          "date": "2024-05-01",
+          "nominal": "2024-05-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "Uganda Martyrs' Day",
+          "date": "2024-06-03",
+          "nominal": "2024-06-03",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "National Heroes Day",
+          "date": "2024-06-09",
+          "nominal": "2024-06-09",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "Independence Day",
+          "date": "2024-10-09",
+          "nominal": "2024-10-09",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "Christmas Day",
+          "date": "2024-12-25",
+          "nominal": "2024-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2024,
+          "name": "Boxing Day",
+          "date": "2024-12-26",
+          "nominal": "2024-12-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "New Year's Day",
+          "date": "2025-01-01",
+          "nominal": "2025-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "NRM Liberation Day",
+          "date": "2025-01-26",
+          "nominal": "2025-01-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "Archbishop Janani Luwum Day",
+          "date": "2025-02-16",
+          "nominal": "2025-02-16",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "International Women's Day",
+          "date": "2025-03-08",
+          "nominal": "2025-03-08",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "Eid al-Fitr",
+          "date": "2025-03-30",
+          "nominal": "2025-03-30",
+          "moved": false,
+          "status": "declared"
+        },
+        {
+          "year": 2025,
+          "name": "Good Friday",
+          "date": "2025-04-18",
+          "nominal": "2025-04-18",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "Easter Monday",
+          "date": "2025-04-21",
+          "nominal": "2025-04-21",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "Labour Day",
+          "date": "2025-05-01",
+          "nominal": "2025-05-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "Uganda Martyrs' Day",
+          "date": "2025-06-03",
+          "nominal": "2025-06-03",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "Eid al-Adha",
+          "date": "2025-06-06",
+          "nominal": "2025-06-06",
+          "moved": false,
+          "status": "declared"
+        },
+        {
+          "year": 2025,
+          "name": "National Heroes Day",
+          "date": "2025-06-09",
+          "nominal": "2025-06-09",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "Independence Day",
+          "date": "2025-10-09",
+          "nominal": "2025-10-09",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "Christmas Day",
+          "date": "2025-12-25",
+          "nominal": "2025-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2025,
+          "name": "Boxing Day",
+          "date": "2025-12-26",
+          "nominal": "2025-12-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "New Year's Day",
+          "date": "2026-01-01",
+          "nominal": "2026-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "NRM Liberation Day",
+          "date": "2026-01-26",
+          "nominal": "2026-01-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "Archbishop Janani Luwum Day",
+          "date": "2026-02-16",
+          "nominal": "2026-02-16",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "International Women's Day",
+          "date": "2026-03-08",
+          "nominal": "2026-03-08",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "Eid al-Fitr",
+          "date": "2026-03-20",
+          "nominal": "2026-03-20",
+          "moved": false,
+          "status": "declared"
+        },
+        {
+          "year": 2026,
+          "name": "Good Friday",
+          "date": "2026-04-03",
+          "nominal": "2026-04-03",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "Easter Monday",
+          "date": "2026-04-06",
+          "nominal": "2026-04-06",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "Labour Day",
+          "date": "2026-05-01",
+          "nominal": "2026-05-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "Eid al-Adha",
+          "date": "2026-05-27",
+          "nominal": "2026-05-27",
+          "moved": false,
+          "status": "declared"
+        },
+        {
+          "year": 2026,
+          "name": "Uganda Martyrs' Day",
+          "date": "2026-06-03",
+          "nominal": "2026-06-03",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "National Heroes Day",
+          "date": "2026-06-09",
+          "nominal": "2026-06-09",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "Independence Day",
+          "date": "2026-10-09",
+          "nominal": "2026-10-09",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "Christmas Day",
+          "date": "2026-12-25",
+          "nominal": "2026-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2026,
+          "name": "Boxing Day",
+          "date": "2026-12-26",
+          "nominal": "2026-12-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "New Year's Day",
+          "date": "2027-01-01",
+          "nominal": "2027-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "NRM Liberation Day",
+          "date": "2027-01-26",
+          "nominal": "2027-01-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "Archbishop Janani Luwum Day",
+          "date": "2027-02-16",
+          "nominal": "2027-02-16",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "International Women's Day",
+          "date": "2027-03-08",
+          "nominal": "2027-03-08",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "Good Friday",
+          "date": "2027-03-26",
+          "nominal": "2027-03-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "Easter Monday",
+          "date": "2027-03-29",
+          "nominal": "2027-03-29",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "Labour Day",
+          "date": "2027-05-01",
+          "nominal": "2027-05-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "Uganda Martyrs' Day",
+          "date": "2027-06-03",
+          "nominal": "2027-06-03",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "National Heroes Day",
+          "date": "2027-06-09",
+          "nominal": "2027-06-09",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "Independence Day",
+          "date": "2027-10-09",
+          "nominal": "2027-10-09",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "Christmas Day",
+          "date": "2027-12-25",
+          "nominal": "2027-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2027,
+          "name": "Boxing Day",
+          "date": "2027-12-26",
+          "nominal": "2027-12-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "New Year's Day",
+          "date": "2028-01-01",
+          "nominal": "2028-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "NRM Liberation Day",
+          "date": "2028-01-26",
+          "nominal": "2028-01-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "Archbishop Janani Luwum Day",
+          "date": "2028-02-16",
+          "nominal": "2028-02-16",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "International Women's Day",
+          "date": "2028-03-08",
+          "nominal": "2028-03-08",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "Good Friday",
+          "date": "2028-04-14",
+          "nominal": "2028-04-14",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "Easter Monday",
+          "date": "2028-04-17",
+          "nominal": "2028-04-17",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "Labour Day",
+          "date": "2028-05-01",
+          "nominal": "2028-05-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "Uganda Martyrs' Day",
+          "date": "2028-06-03",
+          "nominal": "2028-06-03",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "National Heroes Day",
+          "date": "2028-06-09",
+          "nominal": "2028-06-09",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "Independence Day",
+          "date": "2028-10-09",
+          "nominal": "2028-10-09",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "Christmas Day",
+          "date": "2028-12-25",
+          "nominal": "2028-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2028,
+          "name": "Boxing Day",
+          "date": "2028-12-26",
+          "nominal": "2028-12-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "New Year's Day",
+          "date": "2029-01-01",
+          "nominal": "2029-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "NRM Liberation Day",
+          "date": "2029-01-26",
+          "nominal": "2029-01-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "Archbishop Janani Luwum Day",
+          "date": "2029-02-16",
+          "nominal": "2029-02-16",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "International Women's Day",
+          "date": "2029-03-08",
+          "nominal": "2029-03-08",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "Good Friday",
+          "date": "2029-03-30",
+          "nominal": "2029-03-30",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "Easter Monday",
+          "date": "2029-04-02",
+          "nominal": "2029-04-02",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "Labour Day",
+          "date": "2029-05-01",
+          "nominal": "2029-05-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "Uganda Martyrs' Day",
+          "date": "2029-06-03",
+          "nominal": "2029-06-03",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "National Heroes Day",
+          "date": "2029-06-09",
+          "nominal": "2029-06-09",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "Independence Day",
+          "date": "2029-10-09",
+          "nominal": "2029-10-09",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "Christmas Day",
+          "date": "2029-12-25",
+          "nominal": "2029-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2029,
+          "name": "Boxing Day",
+          "date": "2029-12-26",
+          "nominal": "2029-12-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "New Year's Day",
+          "date": "2030-01-01",
+          "nominal": "2030-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "NRM Liberation Day",
+          "date": "2030-01-26",
+          "nominal": "2030-01-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "Archbishop Janani Luwum Day",
+          "date": "2030-02-16",
+          "nominal": "2030-02-16",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "International Women's Day",
+          "date": "2030-03-08",
+          "nominal": "2030-03-08",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "Good Friday",
+          "date": "2030-04-19",
+          "nominal": "2030-04-19",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "Easter Monday",
+          "date": "2030-04-22",
+          "nominal": "2030-04-22",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "Labour Day",
+          "date": "2030-05-01",
+          "nominal": "2030-05-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "Uganda Martyrs' Day",
+          "date": "2030-06-03",
+          "nominal": "2030-06-03",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "National Heroes Day",
+          "date": "2030-06-09",
+          "nominal": "2030-06-09",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "Independence Day",
+          "date": "2030-10-09",
+          "nominal": "2030-10-09",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "Christmas Day",
+          "date": "2030-12-25",
+          "nominal": "2030-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2030,
+          "name": "Boxing Day",
+          "date": "2030-12-26",
+          "nominal": "2030-12-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "New Year's Day",
+          "date": "2031-01-01",
+          "nominal": "2031-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "NRM Liberation Day",
+          "date": "2031-01-26",
+          "nominal": "2031-01-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "Archbishop Janani Luwum Day",
+          "date": "2031-02-16",
+          "nominal": "2031-02-16",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "International Women's Day",
+          "date": "2031-03-08",
+          "nominal": "2031-03-08",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "Good Friday",
+          "date": "2031-04-11",
+          "nominal": "2031-04-11",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "Easter Monday",
+          "date": "2031-04-14",
+          "nominal": "2031-04-14",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "Labour Day",
+          "date": "2031-05-01",
+          "nominal": "2031-05-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "Uganda Martyrs' Day",
+          "date": "2031-06-03",
+          "nominal": "2031-06-03",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "National Heroes Day",
+          "date": "2031-06-09",
+          "nominal": "2031-06-09",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "Independence Day",
+          "date": "2031-10-09",
+          "nominal": "2031-10-09",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "Christmas Day",
+          "date": "2031-12-25",
+          "nominal": "2031-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2031,
+          "name": "Boxing Day",
+          "date": "2031-12-26",
+          "nominal": "2031-12-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "New Year's Day",
+          "date": "2032-01-01",
+          "nominal": "2032-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "NRM Liberation Day",
+          "date": "2032-01-26",
+          "nominal": "2032-01-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "Archbishop Janani Luwum Day",
+          "date": "2032-02-16",
+          "nominal": "2032-02-16",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "International Women's Day",
+          "date": "2032-03-08",
+          "nominal": "2032-03-08",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "Good Friday",
+          "date": "2032-03-26",
+          "nominal": "2032-03-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "Easter Monday",
+          "date": "2032-03-29",
+          "nominal": "2032-03-29",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "Labour Day",
+          "date": "2032-05-01",
+          "nominal": "2032-05-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "Uganda Martyrs' Day",
+          "date": "2032-06-03",
+          "nominal": "2032-06-03",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "National Heroes Day",
+          "date": "2032-06-09",
+          "nominal": "2032-06-09",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "Independence Day",
+          "date": "2032-10-09",
+          "nominal": "2032-10-09",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "Christmas Day",
+          "date": "2032-12-25",
+          "nominal": "2032-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2032,
+          "name": "Boxing Day",
+          "date": "2032-12-26",
+          "nominal": "2032-12-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "New Year's Day",
+          "date": "2033-01-01",
+          "nominal": "2033-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "NRM Liberation Day",
+          "date": "2033-01-26",
+          "nominal": "2033-01-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "Archbishop Janani Luwum Day",
+          "date": "2033-02-16",
+          "nominal": "2033-02-16",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "International Women's Day",
+          "date": "2033-03-08",
+          "nominal": "2033-03-08",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "Good Friday",
+          "date": "2033-04-15",
+          "nominal": "2033-04-15",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "Easter Monday",
+          "date": "2033-04-18",
+          "nominal": "2033-04-18",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "Labour Day",
+          "date": "2033-05-01",
+          "nominal": "2033-05-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "Uganda Martyrs' Day",
+          "date": "2033-06-03",
+          "nominal": "2033-06-03",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "National Heroes Day",
+          "date": "2033-06-09",
+          "nominal": "2033-06-09",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "Independence Day",
+          "date": "2033-10-09",
+          "nominal": "2033-10-09",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "Christmas Day",
+          "date": "2033-12-25",
+          "nominal": "2033-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2033,
+          "name": "Boxing Day",
+          "date": "2033-12-26",
+          "nominal": "2033-12-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "New Year's Day",
+          "date": "2034-01-01",
+          "nominal": "2034-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "NRM Liberation Day",
+          "date": "2034-01-26",
+          "nominal": "2034-01-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "Archbishop Janani Luwum Day",
+          "date": "2034-02-16",
+          "nominal": "2034-02-16",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "International Women's Day",
+          "date": "2034-03-08",
+          "nominal": "2034-03-08",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "Good Friday",
+          "date": "2034-04-07",
+          "nominal": "2034-04-07",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "Easter Monday",
+          "date": "2034-04-10",
+          "nominal": "2034-04-10",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "Labour Day",
+          "date": "2034-05-01",
+          "nominal": "2034-05-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "Uganda Martyrs' Day",
+          "date": "2034-06-03",
+          "nominal": "2034-06-03",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "National Heroes Day",
+          "date": "2034-06-09",
+          "nominal": "2034-06-09",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "Independence Day",
+          "date": "2034-10-09",
+          "nominal": "2034-10-09",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "Christmas Day",
+          "date": "2034-12-25",
+          "nominal": "2034-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2034,
+          "name": "Boxing Day",
+          "date": "2034-12-26",
+          "nominal": "2034-12-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "New Year's Day",
+          "date": "2035-01-01",
+          "nominal": "2035-01-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "NRM Liberation Day",
+          "date": "2035-01-26",
+          "nominal": "2035-01-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "Archbishop Janani Luwum Day",
+          "date": "2035-02-16",
+          "nominal": "2035-02-16",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "International Women's Day",
+          "date": "2035-03-08",
+          "nominal": "2035-03-08",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "Good Friday",
+          "date": "2035-03-23",
+          "nominal": "2035-03-23",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "Easter Monday",
+          "date": "2035-03-26",
+          "nominal": "2035-03-26",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "Labour Day",
+          "date": "2035-05-01",
+          "nominal": "2035-05-01",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "Uganda Martyrs' Day",
+          "date": "2035-06-03",
+          "nominal": "2035-06-03",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "National Heroes Day",
+          "date": "2035-06-09",
+          "nominal": "2035-06-09",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "Independence Day",
+          "date": "2035-10-09",
+          "nominal": "2035-10-09",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "Christmas Day",
+          "date": "2035-12-25",
+          "nominal": "2035-12-25",
+          "moved": false,
+          "status": "rule"
+        },
+        {
+          "year": 2035,
+          "name": "Boxing Day",
+          "date": "2035-12-26",
+          "nominal": "2035-12-26",
+          "moved": false,
+          "status": "rule"
+        }
+      ]
+    }
+  ]
+}
